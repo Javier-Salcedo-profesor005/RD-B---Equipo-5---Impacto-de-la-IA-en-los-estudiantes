@@ -32,7 +32,7 @@ Dataset **AI Impact on Students** de Kaggle (50,000 estudiantes y 16 variables):
 
 ## **Contenido del repositorio**
 
-* `proyecto_mejorado.ipynb`: cuaderno con todo el analisis y los graficos.
+* `proyecto.ipynb`: cuaderno con todo el analisis y los graficos.
 * `data.csv`: datos originales (descargados de Kaggle).
 * `data_traducida.csv`: datos traducidos al espanol (se genera al ejecutar el cuaderno).
 
