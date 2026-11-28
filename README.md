@@ -2,11 +2,11 @@
 
 ### **Integrantes:**
 
-* 1. **Esmerlyn Castillo**
-* 2. **Enmanuel Rosario**
-* 3. **Jose Carlos Fernandez**
-* 4. **Aurora Seri Del Carmen**
-* 5. **Dioni Lebron Ramirez**
+1. **Esmerlyn Castillo**
+2. **Enmanuel Rosario**
+3. **Jose Carlos Fernandez**
+4. **Aurora Seri Del Carmen**
+5. **Dioni Lebron Ramirez**
 
 ## **Caso de estudio: Impacto de la IA en los estudiantes**
 
